@@ -1,0 +1,12 @@
+<resources>
+    <iconback img1="iconback" />
+    <iconmask img1="iconmask" />
+    <iconupon img1="iconupon" />
+    <scale factor="1.0" />
+
+    <!-- Termux:X11 -->
+    <item
+        component="ComponentInfo{com.termux.x11/com.termux.x11.MainActivity}"
+        drawable="termux:x11" />
+
+</resources>
